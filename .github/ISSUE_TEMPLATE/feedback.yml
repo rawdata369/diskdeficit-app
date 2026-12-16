@@ -1,10 +1,10 @@
 name: Feedback or idea
-description: Something you saw here, or an idea for Mac Deficit
+description: Something you saw here, or an idea for Disk Deficit
 labels: [feedback]
 body:
   - type: markdown
     attributes:
-      value: Thanks for following Mac Deficit. There's no public build yet, so this is for feedback on what we've shown and ideas for where it goes.
+      value: Thanks for following Disk Deficit. There's no public build yet, so this is for feedback on what we've shown and ideas for where it goes.
   - type: textarea
     id: what
     attributes:

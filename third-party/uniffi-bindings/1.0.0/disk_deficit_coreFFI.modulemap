@@ -1,0 +1,7 @@
+module disk_deficit_coreFFI {
+    header "disk_deficit_coreFFI.h"
+    export *
+    use "Darwin"
+    use "_Builtin_stdbool"
+    use "_Builtin_stdint"
+}
