@@ -72,4 +72,4 @@ Disk Deficit shows you, the moment it opens, what is filling your Mac's drive, a
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
 - **Feedback on something you've seen?** Open an [issue](../../issues/new/choose).
-- **Follow along** at [rawdatastudio.com](https://rawdatastudio.com/macdeficit/).
+- **Follow along** at [rawdatastudio.com](https://rawdatastudio.com/diskdeficit/).
