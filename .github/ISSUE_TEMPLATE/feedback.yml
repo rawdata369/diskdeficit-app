@@ -4,7 +4,7 @@ labels: [feedback]
 body:
   - type: markdown
     attributes:
-      value: Thanks for following Disk Deficit. There's no public build yet, so this is for feedback on what we've shown and ideas for where it goes.
+      value: Thanks for following Disk Deficit. Version 1.0 is out at diskdeficit.com. This is for feedback on the app or anything shown here, and ideas for where it goes next.
   - type: textarea
     id: what
     attributes:
