@@ -6,6 +6,8 @@ Disk Deficit shows you, the moment it opens, what is filling your Mac's drive, a
 
 **Version 1.2 is out, and free to download** · [Get it at diskdeficit.com](https://diskdeficit.com/#get) · Apple Silicon, macOS 14 or later
 
+Or with [Homebrew](https://brew.sh): `brew install --cask rawdata369/tap/disk-deficit`
+
 Scanning, the treemap, search, where the space went, and moving things to the Trash with Put Back are free for good. Delete Immediately, which skips the Trash, is Premium: open to everyone for 14 days, then $6.99 once for up to 3 Macs, or $12.99 once for a household of up to three, on up to 9 Macs. No subscription.
 
 > This repository is Disk Deficit's public home: screenshots, progress, and a place for your questions and ideas. The app's source code is private.
