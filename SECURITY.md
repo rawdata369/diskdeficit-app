@@ -33,4 +33,4 @@ Disk Deficit is made by one person at RawData Studio. There is no bug bounty.
 - Copies of Disk Deficit from anywhere but diskdeficit.com or the Mac App Store
 
 ## Supported versions
-The newest release: Disk Deficit 1.4, from diskdeficit.com or, once it is approved, the App Store.
+The newest release: Disk Deficit 1.5, from diskdeficit.com or, once it is approved, the App Store.
