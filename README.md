@@ -1,12 +1,12 @@
 # Disk Deficit
 
-***Where did my space go?*** A disk space analyzer for the Mac, by [RawData Studio](https://rawdatastudio.com). Its own site: [diskdeficit.com](https://diskdeficit.com).
+***Your drive, crystal clear.*** A disk space analyzer for the Mac, by [RawData Studio](https://rawdatastudio.com). Its own site: [diskdeficit.com](https://diskdeficit.com).
 
 Disk Deficit shows you, the moment it opens, what is filling your Mac's drive, and lets you clear it safely. It is built for Macs on Apple Silicon, and for anyone who has watched a 256 GB or 512 GB drive fill up and found macOS's own Storage panel no help.
 
-**Version 1.1 is out, and free to download** · [Get it at diskdeficit.com](https://diskdeficit.com/#get) · Apple Silicon, macOS 14 or later
+**Version 1.2 is out, and free to download** · [Get it at diskdeficit.com](https://diskdeficit.com/#get) · Apple Silicon, macOS 14 or later
 
-Scanning, the treemap, search and where the space went are free for good. Moving things to the Trash and deleting them in the app is Premium: open to everyone for 14 days, then $6.99 once for up to 3 Macs, or $12.99 once for a household of up to three, on up to 9 Macs. No subscription.
+Scanning, the treemap, search, where the space went, and moving things to the Trash with Put Back are free for good. Delete Immediately, which skips the Trash, is Premium: open to everyone for 14 days, then $6.99 once for up to 3 Macs, or $12.99 once for a household of up to three, on up to 9 Macs. No subscription.
 
 > This repository is Disk Deficit's public home: screenshots, progress, and a place for your questions and ideas. The app's source code is private.
 
@@ -23,7 +23,7 @@ Scanning, the treemap, search and where the space went are free for good. Moving
 - **Sizes you can trust**: the space files really take, with hard-linked files and copies that share their space counted once, in decimal units as Finder or binary units as Terminal. After a whole-drive scan, a button shows where the drive's used space went: what was found, macOS's own volumes, what could not be read, and the purgeable space macOS frees when it needs room
 - **The treemap crystal**: your drive drawn as an octagon in a bevelled frame, beside the list and always on the same folder. Cut crystals fill it edge to edge, one for each folder and file, sized by the space it takes; folders take the colour of what fills them. Hover for a crystal's name, size and share, click a folder to go inside
 - **Find anything**: type a name and see every match below the folder you are in, largest first, with where each one is and the space they take together; pick a kind (folders, files, videos, documents and more), or a kind alone to see the largest of that kind anywhere on the drive
-- **Clear space safely** (Premium, free for the first 14 days): choose one item or several, in the list or the crystal, and move them to the Trash with their total shown first; Put Back returns them with one click, always, with or without Premium. Or delete immediately when you are sure, with the size first and Return cancelling. When another name or copy still holds a file's data, Disk Deficit says how much space really comes back
+- **Clear space safely**: choose one item or several, in the list or the crystal, and move them to the Trash with their total shown first; Put Back returns them with one click. All of that is free. Or, with Premium, delete immediately when you are sure, with the size first and Return cancelling. When another name or copy still holds a file's data, Disk Deficit says how much space really comes back
 - **What your Mac needs is never offered**: macOS's own files and data, your home folder and its standard folders, and everything macOS protects for your privacy (your contacts, calendars, reminders, notes, messages, mail and Photos library). Disk Deficit says why
 - **Stays up to date**: change something in Finder after a scan and Disk Deficit notices; a quiet note offers Refresh, which catches up without scanning everything again, with its progress and Cancel. It speaks up only when enough has changed, so macOS writing its own logs and caches does not set it off
 - **Full Disk Access asked for, never assumed**: the app explains why it helps and opens the right System Settings page, or carries on with limited access and lists every place it could not read
@@ -69,7 +69,7 @@ Scanning, the treemap, search and where the space went are free for good. Moving
 | The treemap crystal | Complete · December 2026: an octagon filled edge to edge with cut crystals, each folder sized by the space it takes, holding still when something goes to the Trash; the drives drawn the same way |
 | Audit and Overhaul | Complete · November 2026: scanner rebuilt (4× faster, half the memory), one native Mac app with its treemap, checked with VoiceOver, and its own icon |
 | Clearing Space (Trash, Reveal in Finder) | Complete · November 2026: Reveal in Finder, Move to Trash with its size first and Put Back, several things at once, Delete Immediately, changes made in Finder noticed with one-click Refresh, and everything macOS protects for your privacy kept safe |
-| Polish and Release | Under way · December 2026: drives that come and go, settings, search, where a drive's space went, drive details while scanning, and an App Store edition; a code review and cleanup before release; a signed, notarized app; version 1.0 on sale at diskdeficit.com (November 2026); a new look, the octagon of crystals, in the app and its icon (December 2026); version 1.1, free to download, with Premium to clear space in the app (December 2026); the Mac App Store next |
+| Polish and Release | Under way · December 2026: drives that come and go, settings, search, where a drive's space went, drive details while scanning, and an App Store edition; a code review and cleanup before release; a signed, notarized app; version 1.0 on sale at diskdeficit.com (November 2026); a new look, the octagon of crystals, in the app and its icon (December 2026); version 1.1, free to download, with Premium to clear space in the app (December 2026); version 1.2, Move to Trash free (December 2026); the Mac App Store next |
 
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
